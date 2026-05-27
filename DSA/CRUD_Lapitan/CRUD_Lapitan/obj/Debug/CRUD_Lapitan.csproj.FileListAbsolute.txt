@@ -1,0 +1,16 @@
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\bin\Debug\CRUD_Lapitan.exe.config
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\bin\Debug\CRUD_Lapitan.exe
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\bin\Debug\CRUD_Lapitan.pdb
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\CRUD_Lapitan.csproj.AssemblyReference.cache
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\MainWindow.g.cs
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\App.g.cs
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\CRUD_Lapitan_MarkupCompile.cache
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\CRUD_Lapitan_MarkupCompile.lref
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\MainWindow.baml
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\CRUD_Lapitan.g.resources
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\CRUD_Lapitan.Properties.Resources.resources
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\CRUD_Lapitan.csproj.GenerateResource.cache
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\CRUD_Lapitan.csproj.CoreCompileInputs.cache
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\CRUD_Lapitan.exe
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\CRUD_Lapitan.pdb
+C:\Users\25-025s\Downloads\for ms. rose\CRUD_Lapitan\CRUD_Lapitan\obj\Debug\CRUD_Lapitan.exe.config

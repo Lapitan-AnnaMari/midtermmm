@@ -1,0 +1,52 @@
+﻿<Window x:Class="MidtermExam.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MidtermExam"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="446" Width="798"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized">
+    <Grid>
+        <Grid.Background>
+            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                <GradientStop Color="White"/>
+                <GradientStop Color="#FFBFABEC" Offset="1"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+        <TextBlock TextWrapping="Wrap" Text="Employee" Margin="254,4,226,304" FontSize="48" FontFamily="Arial Black"/>
+        <DataGrid x:Name="Itemz" ItemsSource="{Binding shoppings}" AutoGenerateColumns="False"  Margin="24,96,414,157" Background="White">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="*"/>
+                <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="*"/>
+                <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="*"/>
+                <DataGridTextColumn Header="Price" Binding="{Binding Price}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <TextBox Name="IdInput" TextWrapping="Wrap" Margin="90,304,644,98" />
+        <TextBox Name="NameInput" TextWrapping="Wrap" Margin="181,304,423,99"/>
+        <TextBox Name="DescriptionInput" TextWrapping="Wrap" Margin="399,305,190,98"/>
+        <TextBox Name="PriceInput" TextWrapping="Wrap" Margin="630,304,82,97"/>
+        <TextBlock TextWrapping="Wrap" Text="ID" Margin="90,290,443,122" FontWeight="Bold" RenderTransformOrigin="0.51,0.518"/>
+        <TextBlock TextWrapping="Wrap" Text="Name" Margin="181,289,352,126" FontWeight="Bold"/>
+        <TextBlock TextWrapping="Wrap" Text="Description" Margin="399,290,149,124" FontWeight="Bold"/>
+        <TextBlock TextWrapping="Wrap" Text="Salary" Margin="630,287,-97,126" FontWeight="Bold"/>
+        <Button Content="Add" Margin="289,349,414,48" Background="White" Click="AddClick"/>
+        <Button Content="Remove" Margin="413,349,290,48" Background="White" Click="RemoveClick"/>
+        <Button Content="Add To Cart" Margin="546,349,156,48" Background="White" Click="AddToCartClick"/>
+        <Button Content="Clear" Margin="175,349,528,48" Background="White" Click="ClearClick"/>
+        
+        <DataGrid x:Name="Cart" ItemsSource="{Binding cartz}" AutoGenerateColumns="False"  Margin="414,96,24,157" Background="White">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="*"/>
+                <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="*"/>
+                <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="*"/>
+                <DataGridTextColumn Header="Price" Binding="{Binding Price}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <TextBlock TextWrapping="Wrap" Text="Available Items" Margin="134,71,414,341" FontWeight="Bold" RenderTransformOrigin="0.51,0.518" FontSize="16"/>
+        <TextBlock TextWrapping="Wrap" Text="Shopping Cart" Margin="548,75,0,337" FontWeight="Bold" RenderTransformOrigin="0.51,0.518" FontSize="16"/>
+    </Grid>
+</Window>
